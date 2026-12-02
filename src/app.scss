@@ -1,0 +1,28 @@
+@use "./lib/styles/variables.scss" as *;
+@use "sass:list";
+
+* {
+    padding: 0;
+    margin: 0;
+    font-family: Inter Arial sans-serif;
+}
+
+html, body, #app {
+    width: 100%;
+    min-height: 100%;
+    margin: 0;
+}
+
+body {
+    color: $text;
+    background: list.nth($background, 2);
+}
+
+#app {
+    min-height: 100vh;
+}
+
+.content {
+    width: 100%;
+    min-height: 100vh;
+}
